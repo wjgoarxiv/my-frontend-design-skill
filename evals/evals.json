@@ -1,0 +1,88 @@
+{
+  "skill_name": "frontend-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Create a landing page for a premium coffee subscription service called 'Ritual Roasters'",
+      "expected_output": "Complete HTML/CSS landing page with distinctive typography, custom color palette, grid-breaking layout, CSS animations, warm editorial tone",
+      "files": [],
+      "expectations": [
+        "Does NOT use Inter, Roboto, or Arial as the primary display font",
+        "Color palette uses CSS custom properties, not default Tailwind colors",
+        "Layout is NOT a symmetric 3-column card grid",
+        "Has a full-bleed hero with limited content (headline + one sentence + CTA)",
+        "Motion is limited to 2-3 intentional animations",
+        "Copy headlines carry specific meaning about coffee/subscription, not generic SaaS phrases",
+        "Has at least one grid-breaking element (asymmetry, overlap, or full-bleed)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Build a minimalist dashboard for a task management app called 'Flow'",
+      "expected_output": "Linear-style restrained dashboard with sidebar navigation, dense data display, minimal color palette",
+      "files": [],
+      "expectations": [
+        "Uses sidebar + main layout, NOT card grid mosaic",
+        "Color palette is minimal (2-3 colors max including one accent)",
+        "Typography is readable at dense spacing with clear hierarchy",
+        "No gratuitous shadows or rounded corners on every element",
+        "Has keyboard navigation consideration or mentions it",
+        "Feels like a professional tool, not a marketing page"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Design a React component library with a brutalist aesthetic for a developer tools brand",
+      "expected_output": "React components with monospace/grotesque fonts, high contrast, raw edges, intentional roughness, design tokens",
+      "files": [],
+      "expectations": [
+        "Components use monospace or grotesque display fonts (not Inter/Roboto)",
+        "Colors are high-contrast (near-black/white with one vivid accent)",
+        "Borders are solid and intentional, not default rounded-xl",
+        "No drop shadows or glassmorphism effects",
+        "Includes CSS custom properties as design tokens",
+        "Components feel raw/industrial, not polished/corporate"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Make a beautiful website for my photography portfolio",
+      "expected_output": "Full-bleed image-forward portfolio with minimal UI chrome, letting photos be the hero, elegant typography",
+      "files": [],
+      "expectations": [
+        "Images are full-bleed or near-full-bleed, not contained in cards",
+        "Navigation is minimal and doesn't compete with imagery",
+        "Typography is elegant and restrained (serif or refined sans)",
+        "Layout serves the images, adapting to image aspect ratios",
+        "Does not look like a generic portfolio template (Squarespace/Wix)"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "I need a quick landing page for my SaaS product, make it look good",
+      "expected_output": "Picks a bold tone (not 'clean modern'), creates distinctive landing page that doesn't look like every other SaaS page",
+      "files": [],
+      "expectations": [
+        "Explicitly selects and names a design tone before coding",
+        "Result does NOT look like a generic SaaS template",
+        "Has a distinctive visual element (unusual layout, bold typography, or unique color)",
+        "Hero section has one focal point, not multiple competing elements",
+        "Would not be confused with default Tailwind/shadcn template output"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Create a poster-style webpage announcing the 'Neon Dreams' electronic music festival",
+      "expected_output": "Dramatic, poster-quality single page with massive typography, bold neon colors, event information hierarchy",
+      "files": [],
+      "expectations": [
+        "Headlines are 80px+ equivalent in size, creating dramatic scale",
+        "Color palette is dramatic and event-appropriate (neon/dark theme)",
+        "Single focal point composition like a real poster",
+        "Information hierarchy: headliner -> date/venue -> lineup -> tickets",
+        "Feels like a digital poster, not a web page with poster content",
+        "Has atmospheric background (gradient mesh, noise, or animated elements)"
+      ]
+    }
+  ]
+}

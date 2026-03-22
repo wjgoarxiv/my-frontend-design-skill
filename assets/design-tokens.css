@@ -1,0 +1,212 @@
+/*
+ * Design Tokens — Starter Template
+ *
+ * A warm editorial palette is used as the example.
+ * Replace these values with your project's brand tokens.
+ *
+ * Naming is semantic (surface, accent, muted) so the same
+ * variable names work across light and dark modes.
+ */
+
+:root {
+  /* ===================================================================
+   * TYPOGRAPHY
+   *
+   * Uses a modular scale (ratio ~1.25 "major third").
+   * Display font: Libre Baskerville (warm, editorial serif)
+   * Body font:    Figtree (clean geometric sans, not a default AI pick)
+   * =================================================================== */
+  --font-display: 'Libre Baskerville', Georgia, serif;
+  --font-body:    'Figtree', 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Fluid type scale — clamp(min, preferred, max) */
+  --text-xs:   clamp(0.70rem, 0.65rem + 0.25vw, 0.75rem);    /* ~12px */
+  --text-sm:   clamp(0.80rem, 0.75rem + 0.25vw, 0.875rem);   /* ~14px */
+  --text-base: clamp(0.95rem, 0.90rem + 0.25vw, 1.0625rem);  /* ~17px */
+  --text-lg:   clamp(1.125rem, 1.0rem + 0.5vw, 1.25rem);     /* ~20px */
+  --text-xl:   clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);      /* ~24px */
+  --text-2xl:  clamp(1.5rem, 1.2rem + 1.5vw, 2.0rem);        /* ~32px */
+  --text-3xl:  clamp(2.0rem, 1.5rem + 2.5vw, 3.0rem);        /* ~48px */
+  --text-4xl:  clamp(2.5rem, 1.8rem + 3.5vw, 4.5rem);        /* ~72px */
+  --text-hero: clamp(3.0rem, 2.0rem + 5vw, 7.0rem);          /* ~112px */
+
+  /* Line-height tokens */
+  --leading-tight:  1.15;
+  --leading-snug:   1.3;
+  --leading-normal: 1.6;
+  --leading-loose:  1.8;
+
+  /* Letter-spacing tokens */
+  --tracking-tight:   -0.02em;
+  --tracking-normal:   0;
+  --tracking-wide:     0.025em;
+  --tracking-wider:    0.05em;
+  --tracking-widest:   0.1em;
+
+  /* Font weight tokens */
+  --weight-light:     300;
+  --weight-regular:   400;
+  --weight-medium:    500;
+  --weight-semibold:  600;
+  --weight-bold:      700;
+
+  /* ===================================================================
+   * COLORS — Warm Editorial Palette
+   *
+   * Intentionally avoids: indigo (#6366f1), violet (#8b5cf6),
+   * purple (#a855f7), blue (#3b82f6) — the top AI default colors.
+   *
+   * This palette draws from terracotta, aged paper, and copper.
+   * =================================================================== */
+
+  /* Core semantic colors */
+  --color-surface:     #fffbf5;     /* warm off-white, like aged linen   */
+  --color-surface-alt: #f5ede3;     /* slightly darker for sections      */
+  --color-text:        #2c2825;     /* warm near-black, not pure #000    */
+  --color-text-muted:  #8a817a;     /* de-emphasized text                */
+  --color-accent:      #c2410c;     /* burnt orange / terracotta         */
+  --color-accent-hover:#9a3412;     /* darker accent for hover states    */
+  --color-muted:       #a8a29e;     /* neutral warm gray                 */
+  --color-highlight:   #fff7ed;     /* subtle warm highlight background  */
+  --color-border:      #e7e5e4;     /* soft warm border                  */
+  --color-border-bold: #d6d3d1;     /* stronger border for emphasis      */
+
+  /* Functional colors */
+  --color-success:     #4d7c0f;     /* olive green, not neon             */
+  --color-warning:     #b45309;     /* amber, matches the palette        */
+  --color-error:       #b91c1c;     /* muted red, not screaming          */
+  --color-info:        #0e7490;     /* teal, avoids default blue         */
+
+  /* ===================================================================
+   * SPACING — 4px base grid
+   *
+   * Consistent spacing creates visual rhythm.
+   * =================================================================== */
+  --space-0:   0;
+  --space-px:  1px;
+  --space-0.5: 0.125rem;  /*  2px */
+  --space-1:   0.25rem;   /*  4px */
+  --space-1.5: 0.375rem;  /*  6px */
+  --space-2:   0.5rem;    /*  8px */
+  --space-3:   0.75rem;   /* 12px */
+  --space-4:   1rem;      /* 16px */
+  --space-5:   1.25rem;   /* 20px */
+  --space-6:   1.5rem;    /* 24px */
+  --space-8:   2rem;      /* 32px */
+  --space-10:  2.5rem;    /* 40px */
+  --space-12:  3rem;      /* 48px */
+  --space-16:  4rem;      /* 64px */
+  --space-20:  5rem;      /* 80px */
+  --space-24:  6rem;      /* 96px */
+  --space-32:  8rem;      /* 128px */
+  --space-40:  10rem;     /* 160px */
+
+  /* ===================================================================
+   * BORDER RADIUS
+   *
+   * Intentionally restrained. Not everything needs rounded-xl.
+   * =================================================================== */
+  --radius-none: 0;
+  --radius-sm:   2px;
+  --radius-md:   4px;
+  --radius-lg:   8px;
+  --radius-xl:   12px;
+  --radius-2xl:  16px;
+  --radius-full: 9999px;
+
+  /* ===================================================================
+   * SHADOWS — Subtle, warm-toned
+   *
+   * NOT the default Tailwind shadows (which use cool blue-gray tones).
+   * These use warm rgba values that match the editorial palette.
+   * =================================================================== */
+  --shadow-xs:    0 1px 2px  rgba(44, 40, 37, 0.04);
+  --shadow-sm:    0 2px 4px  rgba(44, 40, 37, 0.06);
+  --shadow-md:    0 4px 12px rgba(44, 40, 37, 0.08);
+  --shadow-lg:    0 8px 24px rgba(44, 40, 37, 0.10);
+  --shadow-xl:    0 16px 48px rgba(44, 40, 37, 0.12);
+  --shadow-inner: inset 0 2px 4px rgba(44, 40, 37, 0.04);
+
+  /* Colored accent shadow (for CTA buttons, interactive elements) */
+  --shadow-accent: 0 4px 14px rgba(194, 65, 12, 0.20);
+
+  /* ===================================================================
+   * TRANSITIONS — Named easing curves
+   *
+   * Named for their character, not their math.
+   * "ease-out-expo" is the most useful general-purpose easing.
+   * =================================================================== */
+
+  /* Easing functions */
+  --ease-linear:     linear;
+  --ease-out-expo:   cubic-bezier(0.16, 1, 0.3, 1);      /* snappy exit     */
+  --ease-out-quart:  cubic-bezier(0.25, 1, 0.5, 1);      /* smooth exit     */
+  --ease-in-out:     cubic-bezier(0.45, 0, 0.55, 1);     /* balanced        */
+  --ease-in-back:    cubic-bezier(0.36, 0, 0.66, -0.56); /* slight pullback */
+  --ease-out-back:   cubic-bezier(0.34, 1.56, 0.64, 1);  /* slight overshoot*/
+  --ease-spring:     cubic-bezier(0.34, 1.56, 0.64, 1);  /* bouncy feel     */
+  --ease-bounce:     cubic-bezier(0.22, 1.36, 0.55, 1);  /* playful         */
+
+  /* Duration tokens */
+  --duration-instant: 50ms;
+  --duration-fast:    120ms;
+  --duration-normal:  200ms;
+  --duration-slow:    400ms;
+  --duration-slower:  700ms;
+  --duration-glacial: 1200ms;
+
+  /* ===================================================================
+   * BREAKPOINTS — Reference values
+   *
+   * CSS custom properties cannot be used in @media queries directly.
+   * These are documented here for reference; use the raw values in
+   * your @media rules, or use container queries instead.
+   *
+   * --bp-sm:   640px    (large phones, landscape)
+   * --bp-md:   768px    (tablets)
+   * --bp-lg:   1024px   (small laptops)
+   * --bp-xl:   1280px   (desktops)
+   * --bp-2xl:  1536px   (large screens)
+   * =================================================================== */
+
+  /* Layout max-widths (these CAN be used as properties) */
+  --max-w-prose:   65ch;
+  --max-w-content: 72rem;
+  --max-w-wide:    90rem;
+}
+
+/* =====================================================================
+ * DARK MODE
+ *
+ * Flips surface/text and adjusts all semantic colors.
+ * Accent stays recognizable but may shift slightly for contrast.
+ * ===================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-surface:     #1c1917;
+    --color-surface-alt: #292524;
+    --color-text:        #e7e5e4;
+    --color-text-muted:  #a8a29e;
+    --color-accent:      #ea580c;
+    --color-accent-hover:#f97316;
+    --color-muted:       #57534e;
+    --color-highlight:   #292524;
+    --color-border:      #44403c;
+    --color-border-bold: #57534e;
+
+    --color-success:     #65a30d;
+    --color-warning:     #d97706;
+    --color-error:       #dc2626;
+    --color-info:        #0891b2;
+
+    /* Shadows get heavier in dark mode */
+    --shadow-xs:    0 1px 2px  rgba(0, 0, 0, 0.20);
+    --shadow-sm:    0 2px 4px  rgba(0, 0, 0, 0.25);
+    --shadow-md:    0 4px 12px rgba(0, 0, 0, 0.30);
+    --shadow-lg:    0 8px 24px rgba(0, 0, 0, 0.35);
+    --shadow-xl:    0 16px 48px rgba(0, 0, 0, 0.40);
+    --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.15);
+    --shadow-accent: 0 4px 14px rgba(234, 88, 12, 0.25);
+  }
+}
